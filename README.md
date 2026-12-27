@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1/ddsopian018-hue/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1/rank.svg)](https://make.fun/bounty/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1)
 [![reward](https://make.fun/badge/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1/ddsopian018-hue/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1/reward.svg)](https://make.fun/bounty/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1)
 
-A one-sentence entry for the make.fun bounty "Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse" ($2 pot). The program writes the umbrella's shameless excuse — a beach parasol that lied on the application, finally caught by a background-check gust at the bus stop — to `entry.txt` in the output directory (`MAKEFUN_OUTPUT_DIR`, default `/output`).
+A one-sentence entry for the make.fun bounty "Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse" ($2 pot). The program writes the umbrella's revenge-counting excuse — secretly tallying 214 days left dripping in the hallway closet, then snapping and returning every drop at once down your neck — to `entry.txt` in the output directory (`MAKEFUN_OUTPUT_DIR`, default `/output`).
 
 ## Run it
 
